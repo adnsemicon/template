@@ -1,4 +1,4 @@
-module dummy_tb;
+module dummy_tb
 
   initial begin
     $display("Hello World");
